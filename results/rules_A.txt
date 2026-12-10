@@ -1,0 +1,8 @@
+IF marital-status = Married-civ-spouse AND capital-gain = high(>=5000) THEN income >50K [train prec=0.94, +834/-53]
+IF marital-status = Married-civ-spouse AND education-band = bachelors AND occupation = Exec-managerial THEN income >50K [train prec=0.75, +368/-120]
+IF marital-status = Married-civ-spouse AND education-band = postgrad THEN income >50K [train prec=0.75, +717/-243]
+IF marital-status = Married-civ-spouse AND education-band = bachelors AND capital-loss = some THEN income >50K [train prec=0.87, +73/-11]
+IF marital-status = Married-civ-spouse AND education-band = bachelors AND age = 35-44 THEN income >50K [train prec=0.62, +235/-141]
+IF marital-status = Married-civ-spouse AND age = 45-54 AND education-band = bachelors THEN income >50K [train prec=0.59, +141/-98]
+IF marital-status = Married-civ-spouse AND occupation = Exec-managerial AND hours-per-week = 50+ THEN income >50K [train prec=0.57, +161/-123]
+ELSE income <=50K (default)

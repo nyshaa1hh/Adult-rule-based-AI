@@ -1,0 +1,23 @@
+NUMBERS FOR PAPER
+==================================================
+
+Rows: 32561 | >50K share: 0.241
+
+Chosen settings
+  A: {'target_precision': 0.7, 'min_precision': 0.55, 'max_len': 3}
+  B: {'min_support': 0.005, 'min_conf': 0.8, 'max_len': 3}
+
+Test set (Acc, Prec, Rec, F1, BalAcc, MCC)
+  Majority-class baseline: 0.759 | 0.000 | 0.000 | 0.000 | 0.500 | 0.000
+  A: Sequential covering: 0.836 | 0.759 | 0.465 | 0.577 | 0.709 | 0.504
+  B: Associative (CBA): 0.818 | 0.897 | 0.278 | 0.424 | 0.634 | 0.436
+
+5-fold CV mean +- std (Acc, Prec, Rec, F1, MCC)
+  A: Sequential covering: 0.832 +- 0.003 | 0.793 +- 0.012 | 0.408 +- 0.014 | 0.539 +- 0.013 | 0.486 +- 0.013
+  B: Associative (CBA): 0.816 +- 0.003 | 0.895 +- 0.018 | 0.269 +- 0.010 | 0.414 +- 0.013 | 0.428 +- 0.014
+
+Complexity & fairness (Rules, AvgLen, FitSecs, Male>50K, Female>50K, Gap)
+  A: Sequential covering: 7 | 2.71 | 0.07 | 0.197 | 0.046 | 0.152
+  B: Associative (CBA): 669 | 2.93 | 0.11 | 0.102 | 0.018 | 0.083
+
+Saved files: rules_A.txt, rules_B.txt, fig1_metrics.png, fig2_confusion.png, fig3_fairness.png, fig4_crossval.png
